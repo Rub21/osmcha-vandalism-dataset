@@ -1,0 +1,8 @@
+# Raw outputs of the script (contain user names)
+muestra_osmcha_raw.json
+muestra_osmcha.csv
+muestra_osmcha_anonimizada.csv
+osmchange/
+.env
+__pycache__/
+.DS_Store

@@ -1,0 +1,201 @@
+date,editor,source,imagery_used,create,modify,delete,area,is_suspect,reasons,harmful
+2026-11-29,OsmAnd~ 5.4.10,Not reported,Not reported,68,116,4,238.9363,True,User has multiple blocks,True
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,0,2,0,0.0000,True,User has multiple blocks,True
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,34,50,5,0.0003,True,User has multiple blocks,True
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,1,0,0,0.0000,True,New mapper,True
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial;Public Rights of Way,2,11,0,0.0000,True,User has multiple blocks,True
+2026-11-29,iD 2.42.3,Not reported,Geoportal 2: Orthophotomap (latest aerial imagery) (WMTS),119,28,1,0.0078,False,,True
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,0,30,0,0.0603,True,User has multiple blocks; Crossing ways,True
+2026-11-29,iD 2.42.3,Not reported,"Orthophoto (2016–2018), 1:5000, Latvia",1,4,53,0.0047,True,mass deletion; New mapper,True
+2026-11-29,iD 2.42.3,local knowledge,Bing Maps Aerial,0,3,0,0.0002,True,New mapper; Crossing ways; Impossible oneway,True
+2026-11-29,Organic Maps android 2026.09.29-32-Google,Not reported,Not reported,1,2,0,0.0000,True,New mapper,True
+2026-11-29,JOSM/1.5 (19700 SVN en),Not reported,Not reported,0,10,0,0.4105,False,,True
+2026-11-29,JOSM/1.5 (19700 SVN es),Not reported,Not reported,0,231,0,1.5827,True,mass modification,True
+2026-11-29,JOSM/1.5 (19678 ru),Not reported,Not reported,0,7,0,0.1239,True,User has multiple blocks,True
+2026-11-29,iD 2.42.3,Not reported,PNOA Spain,0,2,0,0.0000,True,New mapper,True
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,2,3,2,0.0004,True,New mapper; Review requested,True
+2026-11-29,iD 2.41.2,gps,Esri World Imagery;unknown.geojson,24,0,0,0.0000,True,New mapper; Disconnected way; Mismatched geometry,True
+2026-11-28,iD 2.42.3,Not reported,Bing Maps Aerial,0,3,1,0.0000,True,New mapper,True
+2026-11-28,iD 2.42.3,MnDot Rail Viewer,Bing Maps Aerial,0,14,0,0.0038,False,,True
+2026-11-28,iD 2.42.3,Not reported,Bing Maps Aerial,1258,22,724,0.8729,False,,True
+2026-11-28,iD 2.42.3,Not reported,OpenStreetMap (Standard),2,1,0,0.0000,True,New mapper,True
+2026-11-28,JOSM/1.5 (19700 it),Microsoft Building Footprints; Bing,Not reported,6511,0,0,0.0051,True,possible import; New mapper; Review requested,True
+2026-11-28,JOSM/1.5 (19700 it),Microsoft Building Footprints; Bing,Not reported,10000,0,0,0.0051,True,possible import; New mapper; Review requested,True
+2026-11-28,DeFlock 2.11.1,Not reported,Not reported,1,0,0,0.0000,False,,True
+2026-11-28,iD 2.42.3,Not reported,Bing Maps Aerial,1,0,0,0.0000,True,New mapper,True
+2026-11-28,iD 2.42.3,Not reported,Esri World Imagery,2,0,0,0.0027,True,New mapper,True
+2026-11-28,Desert Maps ios 2026.11.26,Not reported,Not reported,18,0,0,0.2154,True,New mapper,True
+2026-11-28,GMaps2OSM 1.0 (Android),survey,Not reported,1,0,0,0.0000,True,New mapper,True
+2026-11-28,JOSM/1.5 (19700 SVN en),Not reported,Not reported,0,188,0,1.5513,False,,True
+2026-11-28,iD 2.42.3,Not reported,Bing Maps Aerial,1,0,0,0.0000,True,New mapper,True
+2026-11-28,iD 2.42.3,local knowledge;survey;gps;osm notes,Bing Maps Aerial,1,8,0,0.0000,True,New mapper; Review requested,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,0,17,0,0.0000,False,,True
+2026-11-27,iD 2.43.0-dev,aerial imagery;streetlevel imagery;Straßenbefahrung 2025,Berlin/Geoportal DOP20RGB (2026);Custom (https://imagery.tilda-geo.de/2026/{z}/{x}/{y}.webp?token={apikey} ),2,9,0,0.0000,False,,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,0,4,0,0.0000,True,User has multiple blocks,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,0,37,0,0.0000,True,User has multiple blocks,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,0,52,0,0.0000,True,User has multiple blocks,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,0,7,0,0.0000,True,User has multiple blocks,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,0,4,140,0.0001,True,mass deletion,True
+2026-11-27,iD 2.42.3,Not reported,Mapbox Satellite;Catastro Spain,7,4,0,0.0000,False,,True
+2026-11-27,Desert Maps ios 2026.11.15,Not reported,Not reported,0,1,0,0.0000,True,New mapper,True
+2026-11-27,Desert Maps ios 2026.11.15,Not reported,Not reported,1,0,0,0.0000,True,New mapper,True
+2026-11-27,iD 2.42.3,local knowledge;survey;aerial imagery;gps;streetlevel imagery,PNOA Spain;.gpx data file;Cartografía Ráster del IGN,386,278,26,0.0918,True,Generic name; Mismatched geometry,True
+2026-11-27,JOSM/1.5 (19700 en),Mapbox Satellite,Not reported,2,8,0,0.0000,False,,True
+2026-11-27,JOSM/1.5 (19700 en),Mapbox Satellite,Not reported,12,8,0,0.0001,False,,True
+2026-11-27,JOSM/1.5 (19700 en),Mapbox Satellite,Not reported,8,12,0,0.0002,False,,True
+2026-11-27,iD 2.43.0-dev,streetlevel imagery;mapillary,Berlin/Geoportal DOP20RGB (2026);Mapillary Images,0,10,0,0.0000,False,,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial;.geojson data file,43,2,0,0.0000,False,,True
+2026-11-27,Rapid 2.5.7,aerial imagery,Bing Maps Aerial,223,0,0,0.0000,True,New mapper,True
+2026-11-27,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,True,New mapper,True
+2026-11-27,iD 2.42.3,Not reported,PNOA Spain,0,1,0,0.0000,False,,True
+2026-11-27,Desert Maps ios 2026.11.26,Not reported,Not reported,0,1,0,0.0000,True,New mapper,True
+2026-11-27,Desert Maps ios 2026.11.26,Not reported,Not reported,0,1,0,0.0000,True,New mapper,True
+2026-11-27,Desert Maps ios 2026.11.26,Not reported,Not reported,1,0,0,0.0000,True,New mapper,True
+2026-11-27,JOSM/1.5 (19678 en),OpenStreetMap Carto (Standard),Not reported,3798,0,0,1.1915,True,possible import; New mapper,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,61,2,0,0.0000,True,New mapper; Crossing ways,True
+2026-11-27,iD 2.42.3,Not reported,Bing Maps Aerial,0,8,0,0.0000,False,,True
+2026-11-27,Organic Maps ios 2026.11.11,Not reported,Not reported,1,0,0,0.0000,True,New mapper,True
+2026-11-27,JOSM/1.5 (19700 en),"Trails I originally added, but which the landowner has asked me to remove",Not reported,2,3,263,0.0002,True,mass deletion,True
+2026-11-27,JOSM/1.5 (19700 en),Esri World Imagery (Clarity) Beta; Esri World Imagery,Not reported,52,275,15,0.0648,True,suspect_word; mass modification,True
+2026-11-27,iD 2.42.3,Not reported,CT ECO Orthoimagery (2023),71,459,136,0.0017,False,,True
+2026-11-27,JOSM/1.5 (19700 en),Esri World Imagery,Not reported,2,4,0,0.0001,False,,True
+2026-11-26,iD 2.42.3,local knowledge;https://maps.app.goo.gl/auzF4BnMLaMHPbzdA,Bing Maps Aerial,0,1,0,0.0000,True,suspect_word; New mapper,True
+2026-11-26,Organic Maps android 2026.09.29-32-Google,Not reported,Not reported,4,0,0,0.0000,True,New mapper,True
+2026-11-26,Desert Maps ios 2026.11.26,Not reported,Not reported,3,0,0,0.0000,True,New mapper,True
+2026-11-26,Organic Maps ios 2026.11.11,Not reported,Not reported,1,0,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,Bing Maps Aerial,0,3,5,0.0001,True,New mapper,True
+2026-11-26,JOSM/1.5 (19700 en),Esri World Imagery (Clarity) Beta; USA/Mexico/Canada/Scandinavia Topo Maps,Not reported,257,777,3,0.0198,True,suspect_word; mass modification,True
+2026-11-26,iD 2.42.3,Not reported,Bing Maps Aerial,68,20,152,2521.0439,True,New mapper,True
+2026-11-26,iD 2.42.3,Not reported,Bing Maps Aerial,3,5,0,0.0007,True,New mapper,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,2,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,1,0,0.0000,False,,True
+2026-11-26,Organic Maps ios 2026.11.11,Not reported,Not reported,1,0,0,0.0000,True,New mapper,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,17,1,0,0.0000,False,,True
+2026-11-26,JOSM/1.5 (19649 en),Esri World Imagery,Not reported,1551,45,0,664.0774,True,possible import,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,1,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,3,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,2,0,0.0001,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,1,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,21,19,0,0.0001,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,2,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,1,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,PNOA Spain,0,1,0,0.0000,False,,True
+2026-11-26,Tekneq POI script,business website;Google Business Profile,Not reported,0,75,0,1026.8345,True,suspect_word,True
+2026-11-26,iD 2.42.3,Not reported,Mapbox Satellite,7,1,0,0.0000,False,,True
+2026-11-26,JOSM/1.5 (19649 en),Esri World Imagery,Not reported,34,0,0,0.0001,False,,True
+2026-11-26,JOSM/1.5 (19649 en),Esri World Imagery,Not reported,1631,127,267,382.5639,True,possible import,True
+2026-11-26,iD 2.42.3,Not reported,Mapbox Satellite,0,1,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,Not reported,Custom (https://nt0.napr.gov.ge/NGCache?x={x}&y={y}&z={z}&l=ORTHO_GEORGIA_4 ),6,3,0,0.0000,True,New mapper,True
+2026-11-26,iD 2.42.3,Not reported,Mapbox Satellite,1,0,0,0.0000,True,New mapper; Review requested,True
+2026-11-26,iD 2.39.6,Not reported,LINZ NZ Aerial Imagery,73,5,0,0.0000,False,,True
+2026-11-26,iD 2.42.3,local knowledge;survey;streetlevel imagery,Bing Maps Aerial;Mapbox Satellite,0,3,0,0.0000,True,New mapper; Review requested,True
+2026-11-26,iD 2.39.6,Not reported,LINZ NZ Aerial Imagery,25,2,0,0.0000,False,,True
+2026-11-26,iD 2.39.6,Not reported,LINZ NZ Aerial Imagery,12,5,0,0.0000,False,,True
+2026-11-26,JOSM/1.5 (19700 en),Esri World Imagery,Not reported,2,8,5,0.0003,False,,True
+2026-11-25,iD 2.42.3,Not reported,Mapbox Satellite,0,2,0,0.0000,False,,True
+2026-11-25,Organic Maps android 2026.11.15-Web,Not reported,Not reported,1,0,0,0.0000,True,New mapper,True
+2026-11-25,iD 2.42.3,Not reported,Bing Maps Aerial,1,0,0,0.0000,True,New mapper,True
+2026-11-25,iD 2.42.3,Not reported,Bing Maps Aerial,2,1,0,0.0000,True,New mapper,True
+2026-11-25,iD 2.42.3,Not reported,Bing Maps Aerial;Esri World Imagery,3,21,3,0.0023,True,User has multiple blocks; Crossing ways,True
+2026-11-25,iD 2.42.3,Not reported,Bing Maps Aerial,0,2,0,0.0000,False,,True
+2026-11-25,Desert Maps ios 2026.11.15,Not reported,Not reported,1,0,0,0.0000,True,New mapper,True
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,10,7,0,0.0001,False,,False
+2026-11-29,JOSM/1.5 (19700 de),Baden-Württemberg DOP20,Not reported,163,35,36,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,6,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,4,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,10,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,12,0,0.0001,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,19,0,0.0000,False,,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,0,8,0,0.0000,True,User has multiple blocks,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,0,8,0,0.0000,True,User has multiple blocks,False
+2026-11-29,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK NSUL postcodes; OSMUK Cadastral Parcels,Not reported,359,17,0,0.0000,True,possible import,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,0,1,0,0.0000,False,,False
+2026-11-29,DeFlock 2.11.1,Not reported,Not reported,0,0,1,0.0000,True,New mapper,False
+2026-11-29,DeFlock 2.11.1,Not reported,Not reported,0,0,1,0.0000,True,New mapper,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,0,1,0,0.1729,True,New mapper,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial;Public Rights of Way,10,42,0,0.0002,True,User has multiple blocks; Outdated tags,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,85,2,0,0.0000,False,,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,68,167,1,0.0047,True,User has multiple blocks; Crossing ways; Outdated tags,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,0,1,0,0.0000,True,New mapper,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,14,86,0,0.0832,True,User has multiple blocks; Crossing ways,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,14,15,0,0.0000,True,User has multiple blocks; Outdated tags,False
+2026-11-29,reverter_plugin/36503;JOSM/1.5 (19555 en),OpenStreetMap,Not reported,0,231,0,1.5827,True,suspect_word; mass modification,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,4,0,0.0000,True,New mapper,False
+2026-11-29,StreetComplete_ee 63.4,survey,Not reported,0,42,0,0.0001,False,,False
+2026-11-29,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK NSUL postcodes; OSMUK Cadastral Parcels,Not reported,608,5,0,0.0000,True,possible import,False
+2026-11-29,JOSM/1.5 (19700 de),osm data,Not reported,0,0,2,0.0000,False,,False
+2026-11-29,iD 2.42.3,local knowledge,Esri World Imagery,4,2,0,0.0000,True,New mapper; Review requested,False
+2026-11-29,iD 2.42.3,local knowledge,Esri World Imagery,0,0,1,0.0000,True,New mapper; Review requested,False
+2026-11-29,iD 2.42.3,OSM Latest Keys,BD Ortho IGN,0,1,0,0.0000,False,,False
+2026-11-29,Organic Maps ios 2026.11.11,Not reported,Not reported,1,0,0,0.0000,False,New mapper,False
+2026-11-29,CoMaps android 2026.10.05-19-Google,Not reported,Not reported,0,2,0,0.0001,False,,False
+2026-11-29,Organic Maps ios 2026.11.11,Not reported,Not reported,1,0,0,0.0000,False,New mapper,False
+2026-11-29,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,iD 2.42.3,Not reported,Esri World Imagery,0,6,0,0.0000,False,,False
+2026-11-29,JOSM/1.5 (19700 de),OSMI,Not reported,0,0,1,0.0000,False,,False
+2026-11-29,iD 2.42.3,aerial imagery,Bing Maps Aerial,3,0,0,0.0000,False,,False
+2026-11-29,Organic Maps android 2026.11.14-2-Google,Not reported,Not reported,2,0,0,0.0000,True,New mapper,False
+2026-11-29,Organic Maps android 2026.11.14-2-Google,Not reported,Not reported,3,0,0,0.0000,True,New mapper,False
+2026-11-29,iD 2.42.3,survey,Bing Maps Aerial,3,0,0,0.0000,False,,False
+2026-11-29,iD 2.42.3,aerial imagery;local knowledge,Bing Maps Aerial,351,95,16,0.0001,True,suspect_word,False
+2026-11-29,DeFlock 2.11.1,Not reported,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,DeFlock 2.11.1,Not reported,Not reported,0,1,0,0.0000,False,,False
+2026-11-29,iD 2.42.3,Not reported,Geoportal 2: Orthophotomap (latest aerial imagery) (WMTS),45,29,38,0.2253,False,,False
+2026-11-29,iD 2.42.3,Not reported,Bing Maps Aerial,89,35,1,0.0135,True,New mapper,False
+2026-11-28,StreetComplete_ee 63.4,survey,Not reported,0,2,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,local knowledge;aerial imagery,Bing Maps Aerial,1,0,0,0.0000,True,New mapper; Review requested,False
+2026-11-28,Go Map!! 6.2.1,visited and inspected,Bing,0,1,0,0.0000,False,,False
+2026-11-28,Organic Maps android 2026.11.14-2-Google,Not reported,Not reported,2,0,0,0.0066,True,New mapper,False
+2026-11-28,iD 2.42.3,aerial imagery;OSM Inspector,Esri World Imagery;OSMUK Cadastral Parcels,0,2,1,0.0000,False,,False
+2026-11-28,iD 2.42.3,survey;gps,Baden-Württemberg DOP20;OpenStreetMap GPS traces;.gpx data file,2,3,0,0.0000,False,,False
+2026-11-28,JOSM/1.5 (19481 Debian it),Not reported,Not reported,0,14,0,0.0000,False,,False
+2026-11-28,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK Cadastral Parcels; OSMUK MSUL postcodes,Not reported,372,12,0,0.0001,True,possible import,False
+2026-11-28,iD 2.42.3,Not reported,Bing Maps Aerial,181,25,2,0.0001,True,Review requested,False
+2026-11-28,iD 2.42.3,Not reported,OpenStreetMap (Standard),0,7,0,1.0565,False,,False
+2026-11-28,JOSM/1.5 (19700 SVN en),Hennepin County GIS Imagery 2026; Geotagged Images; survey,Not reported,10,3,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,Not reported,Esri World Imagery,0,1,0,0.0000,False,,False
+2026-11-28,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK Cadastral Parcels; OSMUK MSUL postcodes,Not reported,267,5,0,0.0000,True,possible import,False
+2026-11-28,iD 2.42.3,Not reported,Bing Maps Aerial,1,0,0,0.0000,True,New mapper,False
+2026-11-28,iD 2.42.3,Not reported,OpenStreetMap (Standard),0,1,0,0.3404,False,,False
+2026-11-28,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK Cadastral Parcels; OSMUK MSUL postcodes,Not reported,637,204,3,0.0000,True,possible import,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,survey,Bing Maps Aerial,0,1,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,Not reported,Baden-Württemberg DOP20,1,0,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,Not reported,OpenStreetMap (Standard),3,14,0,2.9193,False,,False
+2026-11-28,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK Cadastral Parcels; OSMUK MSUL postcodes,Not reported,733,29,0,0.0000,True,possible import,False
+2026-11-28,Organic Maps android 2026.11.14-2-Google,Not reported,Not reported,0,1,0,0.0000,True,New mapper,False
+2026-11-28,Organic Maps android 2026.11.14-2-Google,Not reported,Not reported,2,0,0,0.0000,True,New mapper,False
+2026-11-28,iD 2.42.3,Not reported,Mapbox Satellite,0,3,0,0.0000,True,New mapper; Review requested,False
+2026-11-28,iD 2.42.3,local knowledge,Mapbox Satellite,7,22,0,0.0000,True,New mapper; Review requested,False
+2026-11-28,GMaps2OSM 1.0 (Android),Not reported,Not reported,1,0,0,0.0000,True,New mapper,False
+2026-11-28,JOSM/1.5 (19700 de),Mapbox Satellite; Baden-Württemberg DOP20,Not reported,642,257,18,0.0107,True,possible import,False
+2026-11-28,JOSM/1.5 (19700 en),"© Airbus DS (2026), provided by the Airbus Foundation, image date Nov 15, 2026",Not reported,97,21,15,0.0002,False,,False
+2026-11-28,iD 2.42.3,survey,Bing Maps Aerial,1,1,0,0.0000,True,New mapper,False
+2026-11-28,iD 2.42.3,aerial imagery,Esri World Imagery,21,1,5,0.0000,False,,False
+2026-11-28,iD 2.42.3,survey,BD Ortho IGN,41,2,0,0.0003,True,New mapper,False
+2026-11-28,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK Cadastral Parcels; OSMUK MSUL postcodes,Not reported,213,21,0,0.0001,True,possible import,False
+2026-11-28,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK Cadastral Parcels,Not reported,557,46,1,0.0001,True,possible import,False
+2026-11-28,iD 2.42.3,Not reported,Berlin/Geoportal DOP20RGB (2026),0,6,1,0.0000,False,,False
+2026-11-28,iD 2.42.3,Not reported,Berlin/Geoportal DOP20RGB (2026),0,5,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,survey;osm notes,Baden-Württemberg DOP20,0,1,0,0.0000,False,,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,local knowledge,None,2,1,0,0.0000,True,New mapper; Review requested,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,2,0,0.0000,False,,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,2,0,0.0000,False,,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,1,0,0.0000,False,,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,0,1,0.0000,False,,False
+2026-11-28,StreetComplete 64.1,survey,Not reported,0,14,0,0.0000,False,,False
+2026-11-28,iD 2.42.3,Conoscenza diretta – titolare della struttura,Bing Maps Aerial,1,0,0,0.0000,True,New mapper,False
+2026-11-28,iD 2.42.3,Conoscenza diretta – titolare della struttura,Bing Maps Aerial,1,1,0,0.0000,True,New mapper,False
+2026-11-28,iD 2.42.3,Conoscenza diretta – titolare della struttura,Bing Maps Aerial,0,1,0,0.0000,True,New mapper; Review requested,False
+2026-11-28,JOSM/1.5 (19613 en_GB),MAF Orthophoto,Not reported,212,3,0,0.0000,True,possible import,False
+2026-11-28,iD 2.42.3,DPWH:RBI;imagery,Bing Maps Aerial,5,3,0,0.0000,True,New mapper,False
+2026-11-28,JOSM/1.5 (19700 en_GB),Mapbox Satellite; OSMUK Cadastral Parcels,Not reported,507,45,1,0.0000,True,possible import,False
+2026-11-28,Go Map!! 6.2.1,"Aerial imagery, local knowledge",Bing,16,0,0,0.0000,False,,False

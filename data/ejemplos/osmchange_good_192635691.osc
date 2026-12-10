@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (816483 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <way id="556315102" visible="true" version="6" changeset="192635691" timestamp="2026-11-29T20:45:34Z" user="gurglypipe" uid="161022">
+   <nd ref="26396204"/>
+   <nd ref="6558022931"/>
+   <nd ref="1673425466"/>
+   <tag k="check_date:cycleway" v="2026-04-10"/>
+   <tag k="cycleway:both" v="no"/>
+   <tag k="highway" v="tertiary"/>
+   <tag k="lanes" v="2"/>
+   <tag k="lit" v="yes"/>
+   <tag k="maxspeed" v="20 mph"/>
+   <tag k="name" v="Station Road"/>
+   <tag k="parking:lane:both" v="no_stopping"/>
+   <tag k="sidewalk" v="both"/>
+   <tag k="sidewalk:both:surface" v="asphalt"/>
+   <tag k="surface" v="asphalt"/>
+  </way>
+ </modify>
+ <modify>
+  <way id="23258391" visible="true" version="15" changeset="192635691" timestamp="2026-11-29T20:45:35Z" user="gurglypipe" uid="161022">
+   <nd ref="1673425466"/>
+   <nd ref="5492223348"/>
+   <tag k="cycleway:both" v="no"/>
+   <tag k="highway" v="tertiary"/>
+   <tag k="lanes" v="2"/>
+   <tag k="lit" v="yes"/>
+   <tag k="maxspeed" v="20 mph"/>
+   <tag k="name" v="Station Road"/>
+   <tag k="sidewalk" v="both"/>
+   <tag k="sidewalk:both:surface" v="asphalt"/>
+   <tag k="surface" v="asphalt"/>
+  </way>
+ </modify>
+ <modify>
+  <way id="773797941" visible="true" version="7" changeset="192635691" timestamp="2026-11-29T20:45:43Z" user="gurglypipe" uid="161022">
+   <nd ref="5492223348"/>
+   <nd ref="1673425452"/>
+   <nd ref="1673425414"/>
+   <tag k="cycleway:both" v="no"/>
+   <tag k="highway" v="tertiary"/>
+   <tag k="lanes" v="2"/>
+   <tag k="lit" v="yes"/>
+   <tag k="maxspeed" v="20 mph"/>
+   <tag k="name" v="Station Road"/>
+   <tag k="sidewalk" v="both"/>
+   <tag k="sidewalk:both:surface" v="asphalt"/>
+   <tag k="surface" v="asphalt"/>
+  </way>
+ </modify>
+ <modify>
+  <way id="47950169" visible="true" version="17" changeset="192635691" timestamp="2026-11-29T20:47:04Z" user="gurglypipe" uid="161022">
+   <nd ref="2217469"/>
+   <nd ref="5464547755"/>
+   <nd ref="2217626"/>
+   <nd ref="5359870549"/>
+   <nd ref="12025672130"/>
+   <nd ref="5464547757"/>
+   <tag k="bicycle" v="yes"/>
+   <tag k="cycleway:left" v="lane"/>
+   <tag k="cycleway:left:lane" v="advisory"/>
+   <tag k="cycleway:right" v="no"/>
+   <tag k="highway" v="primary"/>
+   <tag k="lanes" v="2"/>
+   <tag k="lcn" v="yes"/>
+   <tag k="lit" v="yes"/>
+   <tag k="maxspeed" v="30 mph"/>
+   <tag k="name" v="China Street"/>
+   <tag k="oneway" v="yes"/>
+   <tag k="parking:both" v="no"/>
+   <tag k="ref" v="A6"/>
+   <tag k="sidewalk" v="both"/>
+   <tag k="sidewalk:both:surface" v="paving_stones"/>
+   <tag k="surface" v="asphalt"/>
+  </way>
+ </modify>
+</osmChange>
