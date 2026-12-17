@@ -41,7 +41,7 @@
 - Precisión: 0.454
 - Recall: 0.673
 - F1: 0.542
-- Ojo: casi todos los changesets revisados pasaron antes por una regla (sesgo de selección).
+- Ojo: los revisores eligen qué revisar, muchas veces filtrando por reglas; el dataset no es una muestra aleatoria (sesgo de selección).
 
 ## Variables por clase (mediana)
 

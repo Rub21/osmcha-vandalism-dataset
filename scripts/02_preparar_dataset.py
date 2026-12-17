@@ -170,7 +170,7 @@ def main():
     L += ["", "## Línea base: reglas de OSMCha (is_suspect)", "",
           f"- Precisión: {prec:.3f}", f"- Recall: {rec:.3f}",
           f"- F1: {2*prec*rec/max(prec+rec,1e-9):.3f}",
-          "- Ojo: casi todos los changesets revisados pasaron antes por una regla (sesgo de selección).", "",
+          "- Ojo: los revisores eligen qué revisar, muchas veces filtrando por reglas; el dataset no es una muestra aleatoria (sesgo de selección).", "",
           "## Variables por clase (mediana)", "", "| Variable | Good | Harmful |", "|---|---|---|"]
     for col in ("n_total", "n_delete", "ratio_delete", "comment_len", "n_tag_keys", "user_changesets_count", "log_area"):
         L.append(f"| {col} | {df.loc[~df.harmful, col].median():.2f} | {df.loc[df.harmful, col].median():.2f} |")
