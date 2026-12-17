@@ -6,3 +6,8 @@ osmchange/
 .env
 __pycache__/
 .DS_Store
+
+# Pipeline (paso 1 y 2): datos crudos y tabla completa, con ids y usuarios
+data/raw/
+data/processed/changesets.csv.gz
+.venv/
